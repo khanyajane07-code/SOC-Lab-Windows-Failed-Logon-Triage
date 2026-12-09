@@ -25,8 +25,7 @@ In a Security Operations Centre (SOC), failed authentication alerts are among th
   *Benign / False Positive.*
   Isolated occurrence, valid account name, and local interactive logon confirm routine user error requiring no escalation.
  
-![Benign User Typo Event 4625]
-(Screenshot%202026-12-09%20094429.png)
+![Benign User Typo Event 4625](Screenshot%202026-12-09%20094429.png)
  
 ---
  
@@ -39,9 +38,8 @@ In a Security Operations Centre (SOC), failed authentication alerts are among th
 • *Analyst Verdict (Phase 2):*
   *Suspicious / True Positive Pattern.*
   In a production enterprise environment, a burst of Event ID 4625 failures within seconds warrants immediate SOC escalation, account lockout verification, and source host/IP correlation.
- 
-![Simulated Brute Force Event 4625]
-(Screenshot%202026-12-09%20094729.png)
+  
+![Simulated Brute Force Event 4625](Screenshot%202026-12-09%20094729.png)
  
 ---
  
